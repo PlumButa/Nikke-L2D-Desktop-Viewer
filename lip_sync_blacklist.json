@@ -112,5 +112,9 @@
   "c871_00.skel": ["action"],
   "c871_01_00.skel": ["action"],
   "c871_02_00.skel": ["action"],
-  "c872_00.skel": ["action"]
+  "c872_00.skel": ["action"],
+  "c601_00.skel": ["action"],
+  "c600_01_00.skel": ["action"],
+  "c017_00.skel": ["action"],
+  "c017_01_00.skel": ["action"]
 }
