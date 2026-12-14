@@ -17,289 +17,583 @@
     },
     {
       "id": "voice_02",
-      "category": "在大廳點擊時II",
+      "category": "在大廳點擊時I",
       "audio": "voices/voice_02.mp3",
-      "text": "哼～最近掉毛好嚴重呢～",
+      "text": "義氣！義氣！義氣！牡丹會要是沒了義氣，就什麼都不是啦！",
       "animation": "action"
     },
     {
       "id": "voice_03",
-      "category": "在大廳點擊時III",
+      "category": "在大廳點擊時II",
       "audio": "voices/voice_03.mp3",
-      "text": "嗯～不要取笑人家是小狗狗嘛～",
+      "text": "哼～最近掉毛好嚴重呢～",
       "animation": "action"
     },
     {
       "id": "voice_04",
-      "category": "在大廳點擊時（好感度10）I",
+      "category": "在大廳點擊時II",
       "audio": "voices/voice_04.mp3",
-      "text": "指揮官！我今天也完美地解決了一樁案件！我很厲害吧？！",
+      "text": "我是牡丹會的部下，波爾！\n……很好，很完美！",
       "animation": "action"
     },
     {
       "id": "voice_05",
-      "category": "在大廳點擊時（好感度10）II",
+      "category": "在大廳點擊時III",
       "audio": "voices/voice_05.mp3",
-      "text": "要是今天也能抓到犯人，請指揮官好好摸摸我的頭吧！",
+      "text": "嗯～不要取笑人家是小狗狗嘛～",
       "animation": "action"
     },
     {
       "id": "voice_06",
-      "category": "在大廳點擊時（好感度10）III",
+      "category": "在大廳點擊時III",
       "audio": "voices/voice_06.mp3",
-      "text": "我會破例讓指揮官像和小狗狗玩一樣逗弄我！\n可是不能太過分哦！",
+      "text": "呼！呼！如果動嘴不行就動手！這是我們羅珊娜姐姐教我的！",
       "animation": "action"
     },
     {
       "id": "voice_07",
-      "category": "在大廳閒置時",
+      "category": "在大廳點擊時（好感度10）I",
       "audio": "voices/voice_07.mp3",
-      "text": "啊啊～指揮官怎麼還不來……",
+      "text": "指揮官！我今天也完美地解決了一樁案件！我很厲害吧？！",
       "animation": "action"
     },
     {
       "id": "voice_08",
-      "category": "在大廳閒置時（好感度10）I",
+      "category": "在大廳點擊時（好感度10）I",
       "audio": "voices/voice_08.mp3",
-      "text": "指揮官去哪了呀！不是說好了要一起巡邏嗎！",
-      "animation": "delight"
+      "text": "就特別允許你摸摸我吧！……但不要太常摸！咳嗯。",
+      "animation": "action"
     },
     {
       "id": "voice_09",
-      "category": "在前哨基地點擊I",
+      "category": "在大廳點擊時（好感度10）II",
       "audio": "voices/voice_09.mp3",
-      "text": "想來警察局坐一會嗎？我不會逮捕您喲！",
+      "text": "要是今天也能抓到犯人，請指揮官好好摸摸我的頭吧！",
       "animation": "action"
     },
     {
       "id": "voice_10",
-      "category": "在前哨基地點擊II",
+      "category": "在大廳點擊時（好感度10）II",
       "audio": "voices/voice_10.mp3",
-      "text": "嗯～今天，該怎麼說呢，感覺有點懶洋洋呢～",
+      "text": "牡丹會說必須保護身邊的人一輩子，所以指揮官就由我來保護！",
       "animation": "action"
     },
     {
       "id": "voice_11",
-      "category": "在前哨基地點擊III",
+      "category": "在大廳點擊時（好感度10）III",
       "audio": "voices/voice_11.mp3",
-      "text": "哼，這麼小的地方，怎麼會有那麼多案件發生？",
+      "text": "我會破例讓指揮官像和小狗狗玩一樣逗弄我！\n可是不能太過分哦！",
       "animation": "action"
     },
     {
       "id": "voice_12",
-      "category": "初次見面",
+      "category": "在大廳點擊時（好感度10）III",
       "audio": "voices/voice_12.mp3",
+      "text": "呃啊啊……一直摸我的話……哦？咳嗯，是指揮官的話，摸幾下我也不會計較啦！",
+      "animation": "action"
+    },
+    {
+      "id": "voice_13",
+      "category": "在大廳閒置時",
+      "audio": "voices/voice_13.mp3",
+      "text": "啊啊～指揮官怎麼還不來……",
+      "animation": "action"
+    },
+    {
+      "id": "voice_14",
+      "category": "在大廳閒置時",
+      "audio": "voices/voice_14.mp3",
+      "text": "居然敢讓波爾等！放肆！",
+      "animation": "action"
+    },
+    {
+      "id": "voice_15",
+      "category": "在大廳閒置時（好感度10）I",
+      "audio": "voices/voice_15.mp3",
+      "text": "指揮官去哪了呀！不是說好了要一起巡邏嗎！",
+      "animation": "delight"
+    },
+    {
+      "id": "voice_16",
+      "category": "在大廳閒置時（好感度10）I",
+      "audio": "voices/voice_16.mp3",
+      "text": "一個人安安靜靜地等著，一點也不像波爾會做的事……但因為是指揮官所以我會等！",
+      "animation": "delight"
+    },
+    {
+      "id": "voice_17",
+      "category": "在前哨基地點擊I",
+      "audio": "voices/voice_17.mp3",
+      "text": "想來警察局坐一會嗎？我不會逮捕您喲！",
+      "animation": "action"
+    },
+    {
+      "id": "voice_18",
+      "category": "在前哨基地點擊I",
+      "audio": "voices/voice_18.mp3",
+      "text": "這裡就由我來守護！不會讓任何人靠近的。",
+      "animation": "action"
+    },
+    {
+      "id": "voice_19",
+      "category": "在前哨基地點擊II",
+      "audio": "voices/voice_19.mp3",
+      "text": "嗯～今天，該怎麼說呢，感覺有點懶洋洋呢～",
+      "animation": "action"
+    },
+    {
+      "id": "voice_20",
+      "category": "在前哨基地點擊II",
+      "audio": "voices/voice_20.mp3",
+      "text": "巡邏完畢，沒有異常！啊，不是這樣……咳嗯，沒有任何異常啦！",
+      "animation": "action"
+    },
+    {
+      "id": "voice_21",
+      "category": "在前哨基地點擊III",
+      "audio": "voices/voice_21.mp3",
+      "text": "哼，這麼小的地方，怎麼會有那麼多案件發生？",
+      "animation": "action"
+    },
+    {
+      "id": "voice_22",
+      "category": "在前哨基地點擊III",
+      "audio": "voices/voice_22.mp3",
+      "text": "羅珊娜姐姐在哪裡啊？我得趕快去接她的說。",
+      "animation": "action"
+    },
+    {
+      "id": "voice_23",
+      "category": "初次見面",
+      "audio": "voices/voice_23.mp3",
       "text": "嗅嗅嗅嗅嗅！相信警察的鼻子吧！我會保護您噠！",
       "animation": "idle"
     },
     {
-      "id": "voice_13",
-      "category": "戰鬥力提升I",
-      "audio": "voices/voice_13.mp3",
-      "text": "天啊，我會好好用噠！",
-      "animation": "idle"
-    },
-    {
-      "id": "voice_14",
-      "category": "戰鬥力提升II",
-      "audio": "voices/voice_14.mp3",
-      "text": "警察的鼻子變得更靈敏啦！",
-      "animation": "idle"
-    },
-    {
-      "id": "voice_15",
-      "category": "戰鬥力提升III",
-      "audio": "voices/voice_15.mp3",
-      "text": "感謝您伸出援手。",
-      "animation": "idle"
-    },
-    {
-      "id": "voice_16",
-      "category": "禮物I",
-      "audio": "voices/voice_16.mp3",
-      "text": "指揮官～！我好喜歡這份禮物呀！",
-      "animation": "idle"
-    },
-    {
-      "id": "voice_17",
-      "category": "禮物II",
-      "audio": "voices/voice_17.mp3",
-      "text": "禮……禮物欸！謝謝啦！",
-      "animation": "idle"
-    },
-    {
-      "id": "voice_18",
-      "category": "禮物III",
-      "audio": "voices/voice_18.mp3",
-      "text": "哇！我收下啦！",
-      "animation": "idle"
-    },
-    {
-      "id": "voice_19",
-      "category": "好感度提升I",
-      "audio": "voices/voice_19.mp3",
-      "text": "非常感謝您。我會一直效忠於您噠！",
-      "animation": "delight"
-    },
-    {
-      "id": "voice_20",
-      "category": "好感度提升II",
-      "audio": "voices/voice_20.mp3",
-      "text": "我喜歡指揮官，就像我喜歡當警察一樣！",
-      "animation": "delight"
-    },
-    {
-      "id": "voice_21",
-      "category": "好感度提升III",
-      "audio": "voices/voice_21.mp3",
-      "text": "以偷走我芳心罪名逮捕您！",
-      "animation": "delight"
-    },
-    {
-      "id": "voice_22",
-      "category": "編隊",
-      "audio": "voices/voice_22.mp3",
-      "text": "這次我也是一起呢！",
-      "animation": "idle"
-    },
-    {
-      "id": "voice_23",
-      "category": "在野外點擊部隊",
-      "audio": "voices/voice_23.mp3",
-      "text": "這是要去哪裡呀？",
-      "animation": "idle"
-    },
-    {
       "id": "voice_24",
-      "category": "在野外移動部隊",
+      "category": "初次見面",
       "audio": "voices/voice_24.mp3",
-      "text": "位置確認，出發啦！",
+      "text": "我是牡丹會秘密幹部的部下，波爾！\n真實身分是祕密所以別問哦。",
       "animation": "idle"
     },
     {
       "id": "voice_25",
-      "category": "進入戰鬥",
+      "category": "戰鬥力提升I",
       "audio": "voices/voice_25.mp3",
-      "text": "出動啦——！",
+      "text": "天啊，我會好好用噠！",
       "animation": "idle"
     },
     {
       "id": "voice_26",
-      "category": "開始戰鬥I",
+      "category": "戰鬥力提升I",
       "audio": "voices/voice_26.mp3",
-      "text": "敵人來啦！",
+      "text": "哦，變得更強了！現在應該沒有人敢小看我了吧？",
       "animation": "idle"
     },
     {
       "id": "voice_27",
-      "category": "開始戰鬥II",
+      "category": "戰鬥力提升II",
       "audio": "voices/voice_27.mp3",
-      "text": "戰鬥開始啦！",
+      "text": "警察的鼻子變得更靈敏啦！",
       "animation": "idle"
     },
     {
       "id": "voice_28",
-      "category": "開始戰鬥III",
+      "category": "戰鬥力提升II",
       "audio": "voices/voice_28.mp3",
-      "text": "我們開始吧！",
+      "text": "吼！既然變得更強，威風也加倍啦！",
       "animation": "idle"
     },
     {
       "id": "voice_29",
-      "category": "換彈I",
+      "category": "戰鬥力提升III",
       "audio": "voices/voice_29.mp3",
-      "text": "正在換彈噢！",
+      "text": "感謝您伸出援手。",
       "animation": "idle"
     },
     {
       "id": "voice_30",
-      "category": "換彈II",
+      "category": "戰鬥力提升III",
       "audio": "voices/voice_30.mp3",
-      "text": "休息一下子再去嘛！",
+      "text": "很好！這個程度的話，被稱為幹部也沒有問題啦！",
       "animation": "idle"
     },
     {
       "id": "voice_31",
-      "category": "換彈III",
+      "category": "禮物I",
       "audio": "voices/voice_31.mp3",
-      "text": "掩護中！",
+      "text": "指揮官～！我好喜歡這份禮物呀！",
       "animation": "idle"
     },
     {
       "id": "voice_32",
-      "category": "可使用爆裂技能",
+      "category": "禮物I",
       "audio": "voices/voice_32.mp3",
-      "text": "出發準備完畢！",
+      "text": "哼，賄賂的話……咳嗯，就這一次，我收下了。",
       "animation": "idle"
     },
     {
       "id": "voice_33",
-      "category": "爆裂技能",
+      "category": "禮物II",
       "audio": "voices/voice_33.mp3",
-      "text": "警察波莉來啦——！您的安全由我來守護！",
+      "text": "禮……禮物欸！謝謝啦！",
       "animation": "idle"
     },
     {
       "id": "voice_34",
-      "category": "全爆裂",
+      "category": "禮物II",
       "audio": "voices/voice_34.mp3",
-      "text": "全都抓住——！",
+      "text": "謝謝你！以牡丹會之名，這份恩情我絕對不會忘記！",
       "animation": "idle"
     },
     {
       "id": "voice_35",
-      "category": "消滅敵人I",
+      "category": "禮物III",
       "audio": "voices/voice_35.mp3",
-      "text": "逮捕完畢！",
+      "text": "哇！我收下啦！",
       "animation": "idle"
     },
     {
       "id": "voice_36",
-      "category": "消滅敵人II",
+      "category": "禮物III",
       "audio": "voices/voice_36.mp3",
-      "text": "打敗他們啦！",
+      "text": "居然還送我這種東西……波、波爾才不會因為這種東西感動呢！",
       "animation": "idle"
     },
     {
       "id": "voice_37",
-      "category": "消滅敵人III",
+      "category": "好感度提升I",
       "audio": "voices/voice_37.mp3",
+      "text": "非常感謝您。我會一直效忠於您噠！",
+      "animation": "delight"
+    },
+    {
+      "id": "voice_38",
+      "category": "好感度提升I",
+      "audio": "voices/voice_38.mp3",
+      "text": "這是秘密哦……其實我最相信指揮官……",
+      "animation": "delight"
+    },
+    {
+      "id": "voice_39",
+      "category": "好感度提升II",
+      "audio": "voices/voice_39.mp3",
+      "text": "我喜歡指揮官，就像我喜歡當警察一樣！",
+      "animation": "delight"
+    },
+    {
+      "id": "voice_40",
+      "category": "好感度提升II",
+      "audio": "voices/voice_40.mp3",
+      "text": "指揮官！前面有警察波莉，後面有牡丹會的波爾，我會一輩子保護你的！",
+      "animation": "delight"
+    },
+    {
+      "id": "voice_41",
+      "category": "好感度提升III",
+      "audio": "voices/voice_41.mp3",
+      "text": "以偷走我芳心罪名逮捕您！",
+      "animation": "delight"
+    },
+    {
+      "id": "voice_42",
+      "category": "好感度提升III",
+      "audio": "voices/voice_42.mp3",
+      "text": "不管指揮官發生什麼事，我都會幫指揮官的！\n因為波爾就是義氣！",
+      "animation": "delight"
+    },
+    {
+      "id": "voice_43",
+      "category": "編隊",
+      "audio": "voices/voice_43.mp3",
+      "text": "這次我也是一起呢！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_44",
+      "category": "編隊",
+      "audio": "voices/voice_44.mp3",
+      "text": "你叫我嗎？",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_45",
+      "category": "在野外點擊部隊",
+      "audio": "voices/voice_45.mp3",
+      "text": "這是要去哪裡呀？",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_46",
+      "category": "在野外點擊部隊",
+      "audio": "voices/voice_46.mp3",
+      "text": "大家各就各位！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_47",
+      "category": "在野外移動部隊",
+      "audio": "voices/voice_47.mp3",
+      "text": "位置確認，出發啦！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_48",
+      "category": "在野外移動部隊",
+      "audio": "voices/voice_48.mp3",
+      "text": "跟著我就對了！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_49",
+      "category": "進入戰鬥",
+      "audio": "voices/voice_49.mp3",
+      "text": "出動啦——！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_50",
+      "category": "進入戰鬥",
+      "audio": "voices/voice_50.mp3",
+      "text": "讓他們好好見識我的威風！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_51",
+      "category": "開始戰鬥I",
+      "audio": "voices/voice_51.mp3",
+      "text": "敵人來啦！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_52",
+      "category": "開始戰鬥I",
+      "audio": "voices/voice_52.mp3",
+      "text": "絕對不會放過你！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_53",
+      "category": "開始戰鬥II",
+      "audio": "voices/voice_53.mp3",
+      "text": "戰鬥開始啦！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_54",
+      "category": "開始戰鬥II",
+      "audio": "voices/voice_54.mp3",
+      "text": "呃啊啊……",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_55",
+      "category": "開始戰鬥III",
+      "audio": "voices/voice_55.mp3",
+      "text": "我們開始吧！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_56",
+      "category": "開始戰鬥III",
+      "audio": "voices/voice_56.mp3",
+      "text": "讓我來對付吧！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_57",
+      "category": "換彈I",
+      "audio": "voices/voice_57.mp3",
+      "text": "正在換彈噢！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_58",
+      "category": "換彈I",
+      "audio": "voices/voice_58.mp3",
+      "text": "乖乖等著！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_59",
+      "category": "換彈II",
+      "audio": "voices/voice_59.mp3",
+      "text": "休息一下子再去嘛！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_60",
+      "category": "換彈II",
+      "audio": "voices/voice_60.mp3",
+      "text": "我的背後就暫時交給你啦！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_61",
+      "category": "換彈III",
+      "audio": "voices/voice_61.mp3",
+      "text": "掩護中！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_62",
+      "category": "換彈III",
+      "audio": "voices/voice_62.mp3",
+      "text": "義氣！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_63",
+      "category": "可使用爆裂技能",
+      "audio": "voices/voice_63.mp3",
+      "text": "出發準備完畢！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_64",
+      "category": "可使用爆裂技能",
+      "audio": "voices/voice_64.mp3",
+      "text": "讓你嚐嚐牡丹會的厲害！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_65",
+      "category": "爆裂技能",
+      "audio": "voices/voice_65.mp3",
+      "text": "警察波莉來啦——！您的安全由我來守護！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_66",
+      "category": "爆裂技能",
+      "audio": "voices/voice_66.mp3",
+      "text": "一次全部，放馬過來吧！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_67",
+      "category": "全爆裂",
+      "audio": "voices/voice_67.mp3",
+      "text": "全都抓住——！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_68",
+      "category": "全爆裂",
+      "audio": "voices/voice_68.mp3",
+      "text": "我不會手下留情的！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_69",
+      "category": "消滅敵人I",
+      "audio": "voices/voice_69.mp3",
+      "text": "逮捕完畢！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_70",
+      "category": "消滅敵人I",
+      "audio": "voices/voice_70.mp3",
+      "text": "哈哈哈！怎麼樣啊！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_71",
+      "category": "消滅敵人II",
+      "audio": "voices/voice_71.mp3",
+      "text": "打敗他們啦！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_72",
+      "category": "消滅敵人II",
+      "audio": "voices/voice_72.mp3",
+      "text": "哼，這種程度不算什麼！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_73",
+      "category": "消滅敵人III",
+      "audio": "voices/voice_73.mp3",
       "text": "下一個目標！",
       "animation": "idle"
     },
     {
-      "id": "voice_38",
+      "id": "voice_74",
+      "category": "消滅敵人III",
+      "audio": "voices/voice_74.mp3",
+      "text": "下一個是誰？",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_75",
       "category": "被擊I",
-      "audio": "voices/voice_38.mp3",
+      "audio": "voices/voice_75.mp3",
       "text": "啊呀！",
       "animation": "idle"
     },
     {
-      "id": "voice_39",
+      "id": "voice_76",
+      "category": "被擊I",
+      "audio": "voices/voice_76.mp3",
+      "text": "噫……",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_77",
       "category": "被擊II",
-      "audio": "voices/voice_39.mp3",
+      "audio": "voices/voice_77.mp3",
       "text": "呃……",
       "animation": "idle"
     },
     {
-      "id": "voice_40",
+      "id": "voice_78",
+      "category": "被擊II",
+      "audio": "voices/voice_78.mp3",
+      "text": "竟、竟敢！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_79",
       "category": "被擊III",
-      "audio": "voices/voice_40.mp3",
+      "audio": "voices/voice_79.mp3",
       "text": "啊啊！",
       "animation": "idle"
     },
     {
-      "id": "voice_41",
+      "id": "voice_80",
+      "category": "被擊III",
+      "audio": "voices/voice_80.mp3",
+      "text": "呃啊啊……",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_81",
       "category": "無法戰鬥",
-      "audio": "voices/voice_41.mp3",
+      "audio": "voices/voice_81.mp3",
       "text": "呃……我先休息一下子……",
       "animation": "idle"
     },
     {
-      "id": "voice_42",
+      "id": "voice_82",
+      "category": "無法戰鬥",
+      "audio": "voices/voice_82.mp3",
+      "text": "牡丹會的波爾……不會止步於此……！",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_83",
       "category": "戰鬥勝利",
-      "audio": "voices/voice_42.mp3",
+      "audio": "voices/voice_83.mp3",
       "text": "您指揮得太棒啦，指揮官～",
+      "animation": "idle"
+    },
+    {
+      "id": "voice_84",
+      "category": "戰鬥勝利",
+      "audio": "voices/voice_84.mp3",
+      "text": "看到了嗎！這就是波爾的威風！",
       "animation": "idle"
     }
   ]
